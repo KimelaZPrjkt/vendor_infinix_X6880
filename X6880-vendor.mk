@@ -6,8 +6,6 @@ PRODUCT_SOONG_NAMESPACES += \
     vendor/infinix/X6880
 
 PRODUCT_COPY_FILES += \
-    vendor/infinix/X6880/proprietary/system/etc/permissions/com.tms.cosdl.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/com.tms.cosdl.xml \
-    vendor/infinix/X6880/proprietary/system/etc/permissions/com.tms.nfc.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/com.tms.nfc.xml \
     vendor/infinix/X6880/proprietary/system/etc/public.libraries-mtk.txt:$(TARGET_COPY_OUT_SYSTEM)/etc/public.libraries-mtk.txt \
     vendor/infinix/X6880/proprietary/vendor/app/mcRegistry/020f0000000000000000000000000000.drbin:$(TARGET_COPY_OUT_VENDOR)/app/mcRegistry/020f0000000000000000000000000000.drbin \
     vendor/infinix/X6880/proprietary/vendor/app/mcRegistry/020f0000000000000000000000000000.tlbin:$(TARGET_COPY_OUT_VENDOR)/app/mcRegistry/020f0000000000000000000000000000.tlbin \
@@ -739,7 +737,6 @@ PRODUCT_COPY_FILES += \
     vendor/infinix/X6880/proprietary/vendor/etc/init/android.hardware.gnss-service.mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.gnss-service.mediatek.rc \
     vendor/infinix/X6880/proprietary/vendor/etc/init/android.hardware.graphics.allocator@4.0-service-mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.graphics.allocator@4.0-service-mediatek.rc \
     vendor/infinix/X6880/proprietary/vendor/etc/init/android.hardware.neuralnetworks-shim-service-mtk.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.neuralnetworks-shim-service-mtk.rc \
-    vendor/infinix/X6880/proprietary/vendor/etc/init/android.hardware.nfc@1.2-service-tms.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.nfc@1.2-service-tms.rc \
     vendor/infinix/X6880/proprietary/vendor/etc/init/android.hardware.secure_element@1.2-service-mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.secure_element@1.2-service-mediatek.rc \
     vendor/infinix/X6880/proprietary/vendor/etc/init/android.hardware.security.keymint-service.trustonic.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.security.keymint-service.trustonic.rc \
     vendor/infinix/X6880/proprietary/vendor/etc/init/camerahalserver.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/camerahalserver.rc \
@@ -951,7 +948,6 @@ PRODUCT_PACKAGES += \
     libvcodecdrv_v3a \
     libvpudv3a_vcodec \
     vendor.mediatek.hardware.rcs@2.0 \
-    7816-3-T1 \
     APUWareApusysServer \
     APUWareHmpServer \
     APUWareUtilsServer \
@@ -1955,10 +1951,6 @@ PRODUCT_PACKAGES += \
     pbrohi5022q_mipi_raw_IdxMgr \
     pbrohi5022q_mipi_raw_tuning \
     libmtkcam_streaminfo_plugin-p1stt \
-    nfc_nci.thn31nfc.tms \
-    tms-cos-dl-common \
-    tms-cos-dl-ree \
-    tms-utils \
     vendor.mediatek.hardware.apuware.apusys@2.0_vendor \
     vendor.mediatek.hardware.apuware.apusys@2.1_vendor \
     vendor.mediatek.hardware.apuware.hmp@1.0_vendor \
@@ -2018,8 +2010,6 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.pq@2.9 \
     vendor.silead.hardware.fingerprintext@1.0-adapter-helper \
     vendor.silead.hardware.fingerprintext@1.0 \
-    vendor.tms.nfc-V1-ndk \
-    vendor.tms.tmsnfc@1.0 \
     vendor.transsion.hardware.trancam.trancamserver@1.0 \
     vendor.transsion.performance.sched@1.0 \
     vendor.trustonic.tee.tui@1.0 \
@@ -2077,8 +2067,6 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.apuware.xrp-V1-ndk \
     vendor.mediatek.hardware.apuware.xrp@1.0 \
     vendor.mediatek.hardware.apuware.xrp@2.0 \
-    com.tms.cosdl \
-    com.tms.nfc \
     android.hardware.biometrics.fingerprint@2.1-service-mediatek.xml \
     android.hardware.biometrics.fingerprint@2.3-service.transsion.xml \
     android.hardware.neuralnetworks-shim-service-mtk.xml \
@@ -2106,7 +2094,6 @@ PRODUCT_PACKAGES += \
     android.hardware.drm@1.4-service.widevine \
     android.hardware.gnss-service.mediatek \
     android.hardware.neuralnetworks-shim-service-mtk \
-    android.hardware.nfc@1.2-service-tms \
     android.hardware.secure_element@1.2-service-mediatek \
     android.hardware.security.keymint-service.trustonic \
     android.hardware.graphics.allocator@4.0-service-mediatek.mt6789 \
